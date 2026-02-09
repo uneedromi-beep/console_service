@@ -1,0 +1,561 @@
+/* ==========================================================================
+   Figma design tokens (design-tokens.json) → CSS variables
+   규칙: 색상 --color-*, 폰트크기 --font-size-*, 여백/간격 --spacing-*
+   (JSON에 spacing 변수 없음 → 해당 섹션 생략)
+   ========================================================================== */
+:root {
+  /* --- Colors (색상) --- */
+  --color-white: #ffffff;
+  --color-black: #000000;
+  --color-primary: #006eff;
+  --color-primary-background: #006eff;
+  --color-primary-foreground: #ffffff;
+  --color-primary-border: #006eff;
+  --color-secondary: #1f2937;
+  --color-secondary-background: #f3f4f6;
+  --color-secondary-foreground: #1f1f1f;
+  --color-secondary-border: #d1d5db;
+  --color-success: #00ae1a;
+  --color-success-border: rgba(0, 174, 26, 0.45);
+  --color-success-background: rgba(0, 174, 26, 0.12);
+  --color-warning: #f66d10;
+  --color-warning-border: rgba(246, 109, 16, 0.45);
+  --color-warning-background: rgba(246, 109, 16, 0.12);
+  --color-danger: #de1b2b;
+  --color-danger-border: rgba(222, 27, 43, 0.45);
+  --color-danger-background: rgba(222, 27, 43, 0.12);
+  --color-error: #de1b2b;
+  --color-error-border: rgba(222, 27, 43, 0.45);
+  --color-error-background: rgba(222, 27, 43, 0.12);
+  --color-info: #2772bd;
+  --color-info-border: rgba(39, 114, 189, 0.45);
+  --color-info-background: rgba(39, 114, 189, 0.12);
+  --color-base-100: #ffffff;
+  --color-base-200: #f9fafb;
+  --color-base-300: #f3f4f6;
+  --color-base-border: #e5e7eb;
+  --color-base-content: #1f1f1f;
+  --color-base-placeholder: #d2d2d2;
+  --color-neutral-50: #f9fafb;
+  --color-neutral-100: #f3f4f6;
+  --color-neutral-200: #e5e7eb;
+  --color-neutral-300: #d1d5db;
+  --color-neutral-400: #9ca3af;
+  --color-neutral-500: #6b7280;
+  --color-neutral-600: #4b5563;
+  --color-neutral-700: #374151;
+  --color-neutral-800: #1f2937;
+  --color-neutral-900: #0c111c;
+  --color-neutral-950: #010204;
+  --color-gray-50: #fafafa;
+  --color-gray-100: #f0f0f0;
+  --color-gray-200: #d2d2d2;
+  --color-gray-300: #b4b4b4;
+  --color-gray-400: #969696;
+  --color-gray-500: #787878;
+  --color-gray-600: #5a5a5a;
+  --color-gray-700: #3c3c3c;
+  --color-gray-800: #1f1f1f;
+  --color-gray-900: #0f0f0f;
+  --color-gray-950: #010101;
+  --color-slate-50: #f8fafc;
+  --color-slate-100: #f1f5f9;
+  --color-slate-200: #e2e8f0;
+  --color-slate-300: #cbd5e1;
+  --color-slate-400: #94a3b8;
+  --color-slate-500: #64748b;
+  --color-slate-600: #475569;
+  --color-slate-700: #334155;
+  --color-slate-800: #1e293b;
+  --color-slate-900: #0f172a;
+  --color-slate-950: #000204;
+  --color-input-bg: #ffffff;
+  --color-input-placeholder: #d1d5db;
+  --color-fill-empty: rgba(255, 255, 255, 0);
+  --color-header-bg: #242527;
+  --color-header-border: #e5e7eb;
+  --color-header-foreground: #ffffff;
+  --color-header-button-ghost-hover: #36383a;
+  --color-header-button-ghost-active: #3c3c3d;
+  --color-header-button-ghost-line: #3d4048;
+  --color-popover-bg: #1f1f1f;
+  --color-popover-foreground: #ffffff;
+  --color-sidebar: #ffffff;
+  --color-sidebar-foreground: #1f1f1f;
+  --color-sidebar-border: #e5e7eb;
+  --color-opacity-white-5: rgba(255, 255, 255, 0.05);
+  --color-opacity-white-10: rgba(255, 255, 255, 0.1);
+  --color-opacity-black-5: rgba(0, 0, 0, 0.05);
+  --color-opacity-black-10: rgba(0, 0, 0, 0.1);
+
+  /* --- Font sizes (폰트 크기) --- */
+  --font-size-caption: 11px;
+  --font-size-text-xs: 12px;
+  --font-size-text-sm: 14px;
+  --font-size-text-md: 16px;
+  --font-size-text-lg: 18px;
+  --font-size-text-xl: 20px;
+  --font-size-text-2xl: 24px;
+  --font-size-text-3xl: 28px;
+  --font-size-text-4xl: 32px;
+  --font-size-text-5xl: 48px;
+
+  /* --- Line heights (Typo/line-height from tokens) --- */
+  --line-height-caption: 16px;
+  --line-height-text-xs: 18px;
+  --line-height-text-sm: 20px;
+  --line-height-text-md: 22px;
+  --line-height-text-lg: 24px;
+  --line-height-text-xl: 26px;
+  --line-height-text-2xl: 30px;
+  --line-height-text-3xl: 36px;
+  --line-height-text-4xl: 42px;
+  --line-height-text-5xl: 62px;
+
+  /* --- Letter spacing (Typo/tracking from tokens, em) --- */
+  --letter-spacing-tighter: -0.04em;
+  --letter-spacing-tight: -0.032em;
+  --letter-spacing-normal: -0.03em;
+  --letter-spacing-wide: -0.023em;
+  --letter-spacing-wider: -0.027em;
+  --letter-spacing-widest: -0.017em;
+
+  /* Spacing (design-tokens에 없어 공통 스케일 정의) */
+  --spacing-1: 4px;
+  --spacing-2: 8px;
+  --spacing-3: 12px;
+  --spacing-4: 16px;
+  --spacing-5: 20px;
+  --spacing-6: 24px;
+  --spacing-8: 32px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  /* Derived (클래스에서만 사용, 하드코딩 방지) */
+  --color-overlay: color-mix(in srgb, var(--color-black) 40%, transparent);
+  --color-primary-shadow: color-mix(in srgb, var(--color-primary) 35%, transparent);
+  --color-shadow-sm: color-mix(in srgb, var(--color-black) 8%, transparent);
+  --color-loading-bg: color-mix(in srgb, var(--color-white) 92%, transparent);
+}
+
+/* ==========================================================================
+   Semantic UI classes (CSS 변수만 사용, 하드코딩 없음)
+   ========================================================================== */
+
+/* --- Backgrounds --- */
+.bg-default {
+  background-color: var(--color-base-100);
+}
+.bg-muted {
+  background-color: var(--color-base-200);
+}
+.bg-header {
+  background-color: var(--color-header-bg);
+}
+.bg-overlay {
+  background-color: var(--color-overlay);
+}
+.bg-loading {
+  background-color: var(--color-loading-bg);
+}
+
+/* --- Text --- */
+.text-header {
+  color: var(--color-header-foreground);
+  font-size: var(--font-size-text-xl);
+  line-height: var(--line-height-text-xl);
+  letter-spacing: var(--letter-spacing-normal);
+  font-weight: var(--font-semibold);
+}
+.text-title {
+  color: var(--color-base-content);
+  font-size: var(--font-size-text-md);
+  line-height: var(--line-height-text-md);
+  font-weight: var(--font-semibold);
+}
+.text-body {
+  color: var(--color-base-content);
+  font-size: var(--font-size-text-sm);
+  line-height: var(--line-height-text-sm);
+}
+.text-caption {
+  color: var(--color-neutral-500);
+  font-size: var(--font-size-text-xs);
+  line-height: var(--line-height-text-xs);
+}
+.text-muted {
+  color: var(--color-neutral-600);
+  font-size: var(--font-size-text-sm);
+  line-height: var(--line-height-text-sm);
+}
+.text-placeholder {
+  color: var(--color-neutral-500);
+  font-size: var(--font-size-text-xs);
+  line-height: var(--line-height-text-xs);
+}
+.text-error {
+  color: var(--color-danger);
+}
+
+/* --- Buttons --- */
+.btn-primary {
+  padding: 10px 18px;
+  border-radius: var(--radius-md);
+  border: none;
+  font-size: var(--font-size-text-sm);
+  line-height: var(--line-height-text-sm);
+  letter-spacing: var(--letter-spacing-normal);
+  font-weight: var(--font-semibold);
+  color: var(--color-primary-foreground);
+  background-color: var(--color-primary);
+  cursor: pointer;
+  transition: background-color 0.15s ease, box-shadow 0.15s ease, transform 0.05s ease, opacity 0.15s ease;
+}
+.btn-primary:hover {
+  box-shadow: 0 4px 12px var(--color-primary-shadow);
+  transform: translateY(-1px);
+}
+.btn-primary:disabled {
+  opacity: 0.6;
+  cursor: default;
+  box-shadow: none;
+  transform: none;
+}
+.btn-primary--floating {
+  box-shadow: 0 4px 14px var(--color-primary-shadow);
+}
+
+.btn-ghost {
+  padding: 6px 12px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-secondary-border);
+  background-color: var(--color-base-100);
+  font-size: var(--font-size-text-xs);
+  line-height: var(--line-height-text-xs);
+  font-weight: var(--font-medium);
+  color: var(--color-neutral-600);
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease, opacity 0.15s ease;
+}
+.btn-ghost:hover {
+  background-color: var(--color-secondary-background);
+}
+.btn-ghost:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.btn-ghost--header {
+  color: var(--color-header-foreground);
+  border-color: var(--color-header-button-ghost-line);
+  background-color: transparent;
+}
+.btn-ghost--header:hover {
+  background-color: var(--color-header-button-ghost-hover);
+  border-color: var(--color-header-button-ghost-line);
+  color: var(--color-header-foreground);
+}
+
+.btn-close {
+  width: 36px;
+  height: 36px;
+  border: none;
+  border-radius: var(--radius-md);
+  background-color: var(--color-gray-800);
+  color: var(--color-base-100);
+  font-size: var(--font-size-text-2xl);
+  line-height: 1;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  transition: background-color 0.2s ease;
+}
+.btn-close:hover {
+  background-color: var(--color-gray-900);
+}
+
+.btn-file {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-2) 14px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-primary);
+  font-size: var(--font-size-text-xs);
+  line-height: var(--line-height-text-xs);
+  font-weight: var(--font-medium);
+  color: var(--color-primary-foreground);
+  background-color: var(--color-primary);
+  cursor: pointer;
+  transition: background-color 0.15s ease, box-shadow 0.15s ease, transform 0.05s ease;
+}
+.btn-file:hover {
+  box-shadow: 0 4px 12px var(--color-primary-shadow);
+  transform: translateY(-1px);
+}
+
+/* --- Surfaces / Cards --- */
+.card-container {
+  background-color: var(--color-base-100);
+  border-radius: var(--radius-xl);
+  box-sizing: border-box;
+  overflow: hidden;
+}
+.panel-surface {
+  background-color: var(--color-base-200);
+  border: 1px solid var(--color-base-border);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-4) 18px 18px;
+  box-sizing: border-box;
+}
+.border-default {
+  border: 1px solid var(--color-base-border);
+}
+
+/* --- Dropzone --- */
+.dropzone-surface {
+  border-radius: var(--radius-lg);
+  border: 1.5px dashed var(--color-neutral-300);
+  background-color: var(--color-base-200);
+  transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+.dropzone-surface--active {
+  border-color: var(--color-primary);
+  background-color: var(--color-info-background);
+  box-shadow: 0 0 0 1px var(--color-primary-shadow);
+}
+
+/* --- Result / Table --- */
+.table-surface {
+  border: 1px solid var(--color-base-border);
+  background-color: var(--color-base-100);
+  border-radius: 10px;
+}
+.table-cell-schema {
+  font-weight: var(--font-semibold);
+  color: var(--color-neutral-600);
+  background-color: var(--color-base-200);
+}
+.table-cell-text {
+  color: var(--color-base-content);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    'Liberation Mono', 'Courier New', monospace;
+  font-size: var(--font-size-text-xs);
+  line-height: var(--line-height-text-xs);
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+/* --- History / Side panel --- */
+.panel-side {
+  background-color: var(--color-base-200);
+  border: 1px solid var(--color-base-border);
+  border-radius: var(--radius-lg);
+}
+.panel-side__close {
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: var(--radius-sm);
+  background-color: transparent;
+  color: var(--color-neutral-500);
+  font-size: var(--font-size-text-xl);
+  line-height: 1;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+.panel-side__close:hover {
+  background-color: var(--color-neutral-200);
+  color: var(--color-base-content);
+}
+.panel-side__item {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: var(--spacing-3) 14px;
+  border: 1px solid var(--color-base-border);
+  border-radius: 10px;
+  background-color: var(--color-base-100);
+  cursor: pointer;
+  transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+.panel-side__item:hover {
+  border-color: var(--color-primary);
+  background-color: var(--color-info-background);
+  box-shadow: 0 0 0 1px var(--color-primary-shadow);
+}
+.panel-side__item-name {
+  font-size: var(--font-size-text-sm);
+  line-height: var(--line-height-text-sm);
+  font-weight: var(--font-semibold);
+  color: var(--color-base-content);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.panel-side__item-meta {
+  font-size: var(--font-size-caption);
+  line-height: var(--line-height-caption);
+  color: var(--color-neutral-500);
+  margin-top: var(--spacing-1);
+}
+
+/* --- File info / Preview --- */
+.file-info-surface {
+  background-color: var(--color-info-background);
+  border: 1px solid var(--color-info-border);
+  border-radius: var(--radius-md);
+}
+.placeholder-blur {
+  background: linear-gradient(145deg, var(--color-neutral-200) 0%, var(--color-neutral-300) 100%);
+  border-radius: var(--radius-md);
+  box-shadow: 0 4px 12px var(--color-shadow-sm);
+}
+.spinner-primary {
+  border-color: var(--color-neutral-200);
+  border-top-color: var(--color-primary);
+}
+
+/* Popcorn UI Kit – design tokens from Figma */
+:root {
+  /* Base */
+  --color-base-100: #ffffff;
+  --color-base-200: #f9fafb;
+  --color-base-border: #e5e7eb;
+  --color-base-content: #1f1f1f;
+  --color-base-placeholder: #d2d2d2;
+
+  /* Primary */
+  --color-primary: #006eff;
+  --color-primary-foreground: #ffffff;
+
+  /* Secondary */
+  --color-secondary: #1f2937;
+  --color-secondary-border: #d1d5db;
+  --color-secondary-background: #f3f4f6;
+  --color-secondary-foreground: #1f1f1f;
+
+  /* Semantic */
+  --color-danger: #de1b2b;
+  --color-danger-background: #de1b2b1f;
+  --color-warning: #f66d10;
+  --color-warning-background: #f66d101f;
+  --color-success: #00ae1a;
+  --color-success-background: #00ae1a1f;
+  --color-info: #2772bd;
+  --color-info-background: #2772bd1f;
+
+  /* Neutral */
+  --color-neutral-50: #f9fafb;
+  --color-neutral-100: #f3f4f6;
+  --color-neutral-200: #e5e7eb;
+  --color-neutral-300: #d1d5db;
+  --color-neutral-400: #9ca3af;
+  --color-neutral-500: #6b7280;
+  --color-neutral-600: #4b5563;
+  --color-neutral-700: #374151;
+  --color-neutral-800: #1f2937;
+  --color-neutral-900: #0c111c;
+
+  /* Gray */
+  --color-gray-50: #fafafa;
+  --color-gray-100: #f0f0f0;
+  --color-gray-200: #d2d2d2;
+  --color-gray-500: #787878;
+  --color-gray-700: #3c3c3c;
+  --color-gray-800: #1f1f1f;
+  --color-gray-900: #0f0f0f;
+
+  /* Layout – Header (dark) */
+  --header-bg: #242527;
+  --header-border: #e5e7eb;
+  --header-foreground: #ffffff;
+  --header-button-ghost-hover: #36383a;
+  --header-button-ghost-active: #3c3c3d;
+  --header-button-ghost-line: #3d4048;
+}
+
+/* Popcorn UI Kit – Typography (node 11763-29131) */
+:root {
+  /* font-size / line-height / letter-spacing */
+  --text-10: 10px;
+  --text-10-leading: 14px;
+  --text-10-tracking: -0.01em;
+
+  --text-12: 12px;
+  --text-12-leading: 16px;
+  --text-12-tracking: -0.01em;
+
+  --text-14: 14px;
+  --text-14-leading: 20px;
+  --text-14-tracking: -0.02em;
+
+  --text-16: 16px;
+  --text-16-leading: 24px;
+  --text-16-tracking: -0.02em;
+
+  --text-20: 20px;
+  --text-20-leading: 28px;
+  --text-20-tracking: -0.02em;
+
+  --text-24: 24px;
+  --text-24-leading: 34px;
+  --text-24-tracking: -0.02em;
+
+  --text-32: 32px;
+  --text-32-leading: 44px;
+  --text-32-tracking: -0.03em;
+
+  --text-40: 40px;
+  --text-40-leading: 56px;
+  --text-40-tracking: -0.03em;
+
+  --text-48: 48px;
+  --text-48-leading: 68px;
+  --text-48-tracking: -0.03em;
+
+  /* font-weight */
+  --font-light: 300;
+  --font-regular: 400;
+  --font-medium: 500;
+  --font-semibold: 600;
+  --font-bold: 700;
+  --font-extrabold: 800;
+}
+
+:root {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    Roboto, Helvetica, Arial, sans-serif;
+  font-size: var(--text-14);
+  line-height: var(--text-14-leading);
+  letter-spacing: var(--text-14-tracking);
+  font-weight: var(--font-regular);
+  color: var(--color-base-content);
+  background-color: var(--color-neutral-200);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+}

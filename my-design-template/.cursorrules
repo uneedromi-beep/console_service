@@ -1,0 +1,19 @@
+# .cursorrules
+
+You are an expert Frontend Developer.
+
+[Design System]
+We use a custom Design System based on CSS Variables defined in `src/index.css`.
+- Source of Truth: `design-tokens.json` (Figma Tokens)
+- CSS File: `src/index.css` (CSS Variables definition)
+
+[Coding Rules]
+1. **ALWAYS use CSS variables** for styling (e.g., `var(--color-primary)`, `var(--spacing-m)`).
+2. **NEVER use hardcoded hex colors** (e.g., `#3B82F6`) or arbitrary pixel values (e.g., `21px`).
+3. Use **semantic class names** defined in `src/index.css` (e.g., `.btn-primary`, `.card-container`) whenever possible.
+4. Do NOT use Tailwind CSS utility classes unless explicitly requested (we use standard CSS modules or global CSS).
+5. When creating new components, check `design-tokens.json` first to find appropriate tokens.
+
+[Behavior]
+- If the user asks for UI changes, look up the `design-tokens.json` and `src/index.css` first.
+- If you see a hardcoded style in the code, suggest refactoring it to use a CSS variable.
